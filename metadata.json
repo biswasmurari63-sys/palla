@@ -1,0 +1,6 @@
+{
+  "name": "PA'LA PACA — Gen-Z Streetwear & Oversized Fashion",
+  "description": "Premium Gen-Z streetwear fashion e-commerce store featuring oversized graphic T-shirts, cinematic lookbook campaigns, and curated collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
